@@ -9,7 +9,7 @@ node_modules/
 .next/
 dist/
 data/datasets/raw/
-datasets/
+/datasets/
 checkpoints/
 *.pt
 *.pth

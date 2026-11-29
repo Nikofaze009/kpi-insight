@@ -1,0 +1,138 @@
+{
+  "generatedAt": "2026-11-04T15:42:27+05:30",
+  "retail": {
+    "id": "uci-online-retail",
+    "name": "UCI Online Retail",
+    "source": "University of California, Irvine Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+    "license": "CC BY 4.0",
+    "rows": 541909,
+    "usableSalesRows": 530104,
+    "cancelledInvoicesExcluded": 9288,
+    "returnsAndInvalidRowsExcluded": 2517,
+    "currency": "GBP",
+    "dateRange": [
+      "2010-12",
+      "2011-12"
+    ],
+    "totalNetSalesGbp": 10666684.54,
+    "monthly": [
+      {
+        "month": "2010-12",
+        "netSalesGbp": 823746.14,
+        "orders": 1559,
+        "customers": 885,
+        "lineItems": 41480
+      },
+      {
+        "month": "2011-01",
+        "netSalesGbp": 691364.56,
+        "orders": 1086,
+        "customers": 741,
+        "lineItems": 34306
+      },
+      {
+        "month": "2011-02",
+        "netSalesGbp": 523631.89,
+        "orders": 1100,
+        "customers": 758,
+        "lineItems": 27105
+      },
+      {
+        "month": "2011-03",
+        "netSalesGbp": 717639.36,
+        "orders": 1454,
+        "customers": 974,
+        "lineItems": 35803
+      },
+      {
+        "month": "2011-04",
+        "netSalesGbp": 537808.62,
+        "orders": 1246,
+        "customers": 856,
+        "lineItems": 29096
+      },
+      {
+        "month": "2011-05",
+        "netSalesGbp": 770536.02,
+        "orders": 1681,
+        "customers": 1056,
+        "lineItems": 36164
+      },
+      {
+        "month": "2011-06",
+        "netSalesGbp": 761739.9,
+        "orders": 1533,
+        "customers": 991,
+        "lineItems": 35977
+      },
+      {
+        "month": "2011-07",
+        "netSalesGbp": 719221.19,
+        "orders": 1475,
+        "customers": 949,
+        "lineItems": 38645
+      },
+      {
+        "month": "2011-08",
+        "netSalesGbp": 759138.38,
+        "orders": 1361,
+        "customers": 935,
+        "lineItems": 34483
+      },
+      {
+        "month": "2011-09",
+        "netSalesGbp": 1058590.17,
+        "orders": 1837,
+        "customers": 1266,
+        "lineItems": 49261
+      },
+      {
+        "month": "2011-10",
+        "netSalesGbp": 1154979.3,
+        "orders": 2040,
+        "customers": 1364,
+        "lineItems": 59304
+      },
+      {
+        "month": "2011-11",
+        "netSalesGbp": 1509496.33,
+        "orders": 2769,
+        "customers": 1664,
+        "lineItems": 83369
+      },
+      {
+        "month": "2011-12",
+        "netSalesGbp": 638792.68,
+        "orders": 819,
+        "customers": 615,
+        "lineItems": 25111
+      }
+    ]
+  },
+  "manufacturing": {
+    "id": "uci-ai4i-2020",
+    "name": "AI4I 2020 Predictive Maintenance",
+    "source": "University of California, Irvine Machine Learning Repository",
+    "url": "https://archive.ics.uci.edu/dataset/601/ai4i+2020+",
+    "license": "CC BY 4.0",
+    "rows": 10000,
+    "machineFailures": 339,
+    "failureRatePercent": 3.39,
+    "failureModes": {
+      "TWF": 46,
+      "HDF": 115,
+      "PWF": 95,
+      "OSF": 98,
+      "RNF": 19
+    }
+  },
+  "serviceComplaints": {
+    "id": "cfpb-consumer-complaints",
+    "name": "CFPB Consumer Complaint Database",
+    "source": "Consumer Financial Protection Bureau",
+    "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+    "status": "not-downloaded",
+    "note": "The official file download is blocked from this environment; the API and download links are documented in DATA-SOURCES.md."
+  }
+}
