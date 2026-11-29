@@ -1,0 +1,22 @@
+:root {
+  --brand-ink: #0c0c0b;
+  --brand-paper: #ebeae3;
+  --brand-surface: #f6f5ef;
+  --brand-line: #ccccc1;
+  --brand-muted: #65665b;
+  --brand-accent: #f05535;
+  --brand-accent-text: #b73520;
+  --brand-font: 'Archivo', 'DM Sans', sans-serif;
+  --color-primary: var(--brand-ink);
+  --color-secondary: #deded3;
+  --color-tertiary: var(--brand-accent-text);
+  --color-neutral: var(--brand-paper);
+  --color-surface: var(--brand-surface);
+  --color-on-surface: var(--brand-ink);
+  --color-border: var(--brand-line);
+  --font-sans: var(--brand-font);
+}
+:root .editorial-site { --ink: var(--brand-paper); --paper: var(--brand-ink); --orange: var(--brand-accent); }
+:root .kinetic-hero { background: var(--brand-ink); color: var(--brand-paper); }
+:root .editorial-site [data-nav-theme=light] { background: var(--brand-paper); }
+:root .editorial-nav .brand-mark { color: var(--brand-ink); background: var(--brand-paper); }
